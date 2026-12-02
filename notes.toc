@@ -144,3 +144,7 @@
 \contentsline {chapter}{\numberline {15}board of directors and Managers}{64}{chapter.15}%
 \contentsline {subsection}{\numberline {15.0.1}Executive vs. Non-Executive Directors}{64}{subsection.15.0.1}%
 \contentsline {subsection}{\numberline {15.0.2} C-level Executives}{65}{subsection.15.0.2}%
+\contentsline {chapter}{\numberline {16}digital trasformation}{66}{chapter.16}%
+\contentsline {section}{\numberline {16.1}digitization, digitalization, digital transformation}{67}{section.16.1}%
+\contentsline {subsection}{\numberline {16.1.1}advantagies of digital transformation}{67}{subsection.16.1.1}%
+\contentsline {subsection}{\numberline {16.1.2}challengers of digital trasformation}{67}{subsection.16.1.2}%
