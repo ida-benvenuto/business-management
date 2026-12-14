@@ -1,6 +1,6 @@
 # Fdb version 4
-["pdflatex"] 1797243377.4305 "/Users/idabenvenuto/Desktop/spagna/business management/notes.tex" "notes.pdf" "notes" 1797243379.0432 0
-  "/Users/idabenvenuto/Desktop/spagna/business management/notes.tex" 1797243377.15489 134740 4660831c3883ea57c845f270ee2323a1 ""
+["pdflatex"] 1797243443.63625 "/Users/idabenvenuto/Desktop/spagna/business management/notes.tex" "notes.pdf" "notes" 1797243445.21998 0
+  "/Users/idabenvenuto/Desktop/spagna/business management/notes.tex" 1797243443.34796 134406 8b4e15add87aa05567ddbd76c08b7e19 ""
   "/usr/local/texlive/2025basic/texmf-dist/fonts/enc/dvips/cm-super/cm-super-t1.enc" 1136849721 2971 def0b6c1f0b107b3b936def894055589 ""
   "/usr/local/texlive/2025basic/texmf-dist/fonts/enc/dvips/cm-super/cm-super-ts1.enc" 1136849721 2900 1537cc8184ad1792082cd229ecc269f4 ""
   "/usr/local/texlive/2025basic/texmf-dist/fonts/tfm/jknappen/ec/ecbx1200.tfm" 1136768653 3584 402da0b29eafbad07963b1224b222f18 ""
@@ -196,10 +196,10 @@
   "imm/Screenshot 2026-10-14 alle 11.29.03.png" 1791970145.97879 267102 0fe76df9f1f1a75ec1a0aa8e59f971b9 ""
   "imm/Screenshot 2026-10-14 alle 11.58.30.png" 1791971912.6528 245080 9e069792293823ed0d5cfc1a981d62ea ""
   "imm/Screenshot 2026-11-11 alle 12.14.21.png" 1794395667.05626 553392 ba0a0a787cfaa61e75d8a226f7867372 ""
-  "notes.aux" 1797243378.91514 27036 4e9f6392e7b873facf1db92a6ac55ae9 "pdflatex"
-  "notes.out" 1797243378.91742 25915 0a2d250a01b7f6bbe8b29e85e1f8b0e7 "pdflatex"
-  "notes.tex" 1797243377.15489 134740 4660831c3883ea57c845f270ee2323a1 ""
-  "notes.toc" 1797243378.91773 13357 9158bfeca5331158e4deefb7919c1e38 "pdflatex"
+  "notes.aux" 1797243445.09978 27036 4e9f6392e7b873facf1db92a6ac55ae9 "pdflatex"
+  "notes.out" 1797243445.10209 25915 0a2d250a01b7f6bbe8b29e85e1f8b0e7 "pdflatex"
+  "notes.tex" 1797243443.34796 134406 8b4e15add87aa05567ddbd76c08b7e19 ""
+  "notes.toc" 1797243445.10235 13357 9158bfeca5331158e4deefb7919c1e38 "pdflatex"
   (generated)
   "notes.aux"
   "notes.log"
