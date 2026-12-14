@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.27 (TeX Live 2025) (preloaded format=pdflatex 2025.11.15)  14 DEC 2026 11:09
+This is pdfTeX, Version 3.141592653-2.6-1.40.27 (TeX Live 2025) (preloaded format=pdflatex 2025.11.15)  14 DEC 2026 11:16
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -1047,12 +1047,12 @@ Chapter 7.
 <imm/Screenshot 2026-09-30 alle 13.29.41.png, id=890, 701.62125pt x 529.98pt>
 File: imm/Screenshot 2026-09-30 alle 13.29.41.png Graphic file (type png)
 <use imm/Screenshot 2026-09-30 alle 13.29.41.png>
-Package pdftex.def Info: imm/Screenshot 2026-09-30 alle 13.29.41.png  used on input line 876.
+Package pdftex.def Info: imm/Screenshot 2026-09-30 alle 13.29.41.png  used on input line 875.
 (pdftex.def)             Requested size: 364.19667pt x 275.10596pt.
 <imm/Screenshot 2026-09-30 alle 13.34.26.png, id=891, 508.90125pt x 459.7175pt>
 File: imm/Screenshot 2026-09-30 alle 13.34.26.png Graphic file (type png)
 <use imm/Screenshot 2026-09-30 alle 13.34.26.png>
-Package pdftex.def Info: imm/Screenshot 2026-09-30 alle 13.34.26.png  used on input line 883.
+Package pdftex.def Info: imm/Screenshot 2026-09-30 alle 13.34.26.png  used on input line 882.
 (pdftex.def)             Requested size: 364.19667pt x 329.01117pt.
 
 
@@ -1065,7 +1065,7 @@ Chapter 8.
 [31
 
 ]
-Overfull \hbox (5.76549pt too wide) in paragraph at lines 926--927
+Overfull \hbox (5.76549pt too wide) in paragraph at lines 925--926
 []\T1/cmr/m/n/12 footwear com-pany: 1st cri-te-ria sep-a-rates performance-oriented from nonathletic-oriented
  []
 
@@ -1078,7 +1078,7 @@ Chapter 9.
 <imm/Screenshot 2026-10-14 alle 11.29.03.png, id=920, 680.5425pt x 424.58624pt>
 File: imm/Screenshot 2026-10-14 alle 11.29.03.png Graphic file (type png)
 <use imm/Screenshot 2026-10-14 alle 11.29.03.png>
-Package pdftex.def Info: imm/Screenshot 2026-10-14 alle 11.29.03.png  used on input line 972.
+Package pdftex.def Info: imm/Screenshot 2026-10-14 alle 11.29.03.png  used on input line 971.
 (pdftex.def)             Requested size: 318.66948pt x 198.81699pt.
 
 
@@ -1088,7 +1088,7 @@ Package pdftex.def Info: imm/Screenshot 2026-10-14 alle 11.29.03.png  used on in
 <imm/Screenshot 2026-10-14 alle 11.58.30.png, id=926, 448.67625pt x 306.14375pt>
 File: imm/Screenshot 2026-10-14 alle 11.58.30.png Graphic file (type png)
 <use imm/Screenshot 2026-10-14 alle 11.58.30.png>
-Package pdftex.def Info: imm/Screenshot 2026-10-14 alle 11.58.30.png  used on input line 980.
+Package pdftex.def Info: imm/Screenshot 2026-10-14 alle 11.58.30.png  used on input line 979.
 (pdftex.def)             Requested size: 318.66948pt x 217.44298pt.
 
 
@@ -1113,7 +1113,7 @@ Chapter 11.
 [41
 
 ]
-Underfull \hbox (badness 1383) in paragraph at lines 1121--1122
+Underfull \hbox (badness 1383) in paragraph at lines 1120--1121
 []|\T1/cmr/m/n/12 Lucrative com-pen-sa-tion pack-ages and ben-e-fits
  []
 
@@ -1123,9 +1123,9 @@ Underfull \hbox (badness 1383) in paragraph at lines 1121--1122
 pdfTeX warning (ext4): destination with the same identifier (name{table.11.1}) has been already used, duplicate ignored
 <argument> ...shipout:D \box_use:N \l_shipout_box 
                                                   \__shipout_drop_firstpage_...
-l.1132     \item
+l.1131     \item
                  LBO (Leveraged Buyout): A financial transaction where a com...]
-Overfull \hbox (1.93658pt too wide) in paragraph at lines 1143--1144
+Overfull \hbox (1.93658pt too wide) in paragraph at lines 1142--1143
 \T1/cmr/m/n/12 and re-duced com-pe-ti-tion. dis-ad-van-tages in-clude po-ten-tial an-titrust is-sues, cul-tural clashes,
  []
 
@@ -1144,12 +1144,12 @@ Chapter 12.
 ]
 
 [47]
-Overfull \hbox (1.56778pt too wide) in paragraph at lines 1348--1349
+Overfull \hbox (1.56778pt too wide) in paragraph at lines 1347--1348
 \T1/cmr/m/n/12 The \T1/cmr/bx/n/12 Gen-eral Data Pro-tec-tion Reg-u-la-tion (GDPR) \T1/cmr/m/n/12 is \T1/cmr/bx/n/12 Reg-u-la-tion (EU) 2016/679\T1/cmr/m/n/12 . 
  []
 
 [48]
-Overfull \hbox (0.36798pt too wide) in paragraph at lines 1414--1415
+Overfull \hbox (0.36798pt too wide) in paragraph at lines 1413--1414
 []\T1/cmr/bx/n/12 Legitimate in-ter-ests: \T1/cmr/m/n/12 a nec-es-sary, law-ful in-ter-est, bal-anced against peo-ple's rights. 
  []
 
@@ -1187,7 +1187,7 @@ Chapter 14.
 <imm/Screenshot 2026-11-11 alle 12.14.21.png, id=1104, 526.96875pt x 474.77374pt>
 File: imm/Screenshot 2026-11-11 alle 12.14.21.png Graphic file (type png)
 <use imm/Screenshot 2026-11-11 alle 12.14.21.png>
-Package pdftex.def Info: imm/Screenshot 2026-11-11 alle 12.14.21.png  used on input line 1949.
+Package pdftex.def Info: imm/Screenshot 2026-11-11 alle 12.14.21.png  used on input line 1948.
 (pdftex.def)             Requested size: 364.19667pt x 328.13757pt.
 
 
@@ -1199,7 +1199,7 @@ Package pdftex.def Info: imm/Screenshot 2026-11-11 alle 12.14.21.png  used on in
 Chapter 15.
 
 Package hyperref Warning: Difference (2) between bookmark levels is greater 
-(hyperref)                than one, level fixed on input line 2002.
+(hyperref)                than one, level fixed on input line 2001.
 
 
 
@@ -1232,7 +1232,7 @@ Here is how much of TeX's memory you used:
  319 hyphenation exceptions out of 8191
  98i,11n,101p,834b,635s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/local/texlive/2025basic/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi12.pfb></usr/local/texlive/2025basic/texmf-dist/fonts/type1/public/amsfonts/cm/cmr12.pfb></usr/local/texlive/2025basic/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb></usr/local/texlive/2025basic/texmf-dist/fonts/type1/public/cm-super/sfbx1200.pfb></usr/local/texlive/2025basic/texmf-dist/fonts/type1/public/cm-super/sfbx1440.pfb></usr/local/texlive/2025basic/texmf-dist/fonts/type1/public/cm-super/sfbx1728.pfb></usr/local/texlive/2025basic/texmf-dist/fonts/type1/public/cm-super/sfbx2074.pfb></usr/local/texlive/2025basic/texmf-dist/fonts/type1/public/cm-super/sfbx2488.pfb></usr/local/texlive/2025basic/texmf-dist/fonts/type1/public/cm-super/sfrm1000.pfb></usr/local/texlive/2025basic/texmf-dist/fonts/type1/public/cm-super/sfrm1200.pfb></usr/local/texlive/2025basic/texmf-dist/fonts/type1/public/cm-super/sfrm1440.pfb></usr/local/texlive/2025basic/texmf-dist/fonts/type1/public/cm-super/sfti1200.pfb>
-Output written on notes.pdf (68 pages, 3566823 bytes).
+Output written on notes.pdf (68 pages, 3566629 bytes).
 PDF statistics:
  1260 PDF objects out of 1440 (max. 8388607)
  1136 compressed objects within 12 object streams
