@@ -1,6 +1,6 @@
 # Fdb version 4
-["pdflatex"] 1797245152.91257 "/Users/idabenvenuto/Desktop/spagna/business management/notes.tex" "notes.pdf" "notes" 1797245154.45982 0
-  "/Users/idabenvenuto/Desktop/spagna/business management/notes.tex" 1797245152.65388 134897 a9d26390a9c30011e09c41b96c95241b ""
+["pdflatex"] 1797250075.01073 "/Users/idabenvenuto/Desktop/spagna/business management/notes.tex" "notes.pdf" "notes" 1797250076.66809 0
+  "/Users/idabenvenuto/Desktop/spagna/business management/notes.tex" 1797250074.72197 134519 e9d7ac2adf87f34e99f891e066a1725d ""
   "/usr/local/texlive/2025basic/texmf-dist/fonts/enc/dvips/cm-super/cm-super-t1.enc" 1136849721 2971 def0b6c1f0b107b3b936def894055589 ""
   "/usr/local/texlive/2025basic/texmf-dist/fonts/enc/dvips/cm-super/cm-super-ts1.enc" 1136849721 2900 1537cc8184ad1792082cd229ecc269f4 ""
   "/usr/local/texlive/2025basic/texmf-dist/fonts/tfm/jknappen/ec/ecbx1200.tfm" 1136768653 3584 402da0b29eafbad07963b1224b222f18 ""
@@ -196,10 +196,11 @@
   "imm/Screenshot 2026-10-14 alle 11.29.03.png" 1791970145.97879 267102 0fe76df9f1f1a75ec1a0aa8e59f971b9 ""
   "imm/Screenshot 2026-10-14 alle 11.58.30.png" 1791971912.6528 245080 9e069792293823ed0d5cfc1a981d62ea ""
   "imm/Screenshot 2026-11-11 alle 12.14.21.png" 1794395667.05626 553392 ba0a0a787cfaa61e75d8a226f7867372 ""
-  "notes.aux" 1797245154.33716 27036 2328eaf16edfdb81c03e07fb58a85968 "pdflatex"
-  "notes.out" 1797245154.33956 25915 392a40ab6708daf99b9158d6f6e79e91 "pdflatex"
-  "notes.tex" 1797245152.65388 134897 a9d26390a9c30011e09c41b96c95241b ""
-  "notes.toc" 1797245154.33983 13357 75ad2317952eb520fc3dbebcab8b3b11 "pdflatex"
+  "imm/Screenshot 2026-12-14 alle 13.07.05.png" 1797250027.1403 283357 0ad91030f058dfb71c3d2ff5c4a148ef ""
+  "notes.aux" 1797250076.55414 26986 f7c985003e01c454ff63ec35cdcf20a8 "pdflatex"
+  "notes.out" 1797250076.55646 25827 9cbfdeb96da00ce0a68f9e90cabac4d2 "pdflatex"
+  "notes.tex" 1797250074.72197 134519 e9d7ac2adf87f34e99f891e066a1725d ""
+  "notes.toc" 1797250076.55672 13383 5040c476a51a0c92ac0fd7521925cb08 "pdflatex"
   (generated)
   "notes.aux"
   "notes.log"

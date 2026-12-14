@@ -48,104 +48,104 @@
 \contentsline {section}{\numberline {6.8}Returns: ROI, ROA and ROE}{26}{section.6.8}%
 \contentsline {section}{\numberline {6.9}Interpreting comparisons}{26}{section.6.9}%
 \contentsline {chapter}{\numberline {7}marketing 30/09/2026}{27}{chapter.7}%
-\contentsline {section}{\numberline {7.1}tangible product and pure service}{27}{section.7.1}%
-\contentsline {section}{\numberline {7.2}satisfaction and loyalty}{28}{section.7.2}%
-\contentsline {section}{\numberline {7.3}market }{28}{section.7.3}%
-\contentsline {subsection}{\numberline {7.3.1}strategic marketing}{28}{subsection.7.3.1}%
-\contentsline {subsubsection}{business portfolio}{28}{section*.9}%
-\contentsline {section}{\numberline {7.4}boston consulting group matrix}{29}{section.7.4}%
+\contentsline {section}{\numberline {7.1}tactical marketing}{27}{section.7.1}%
+\contentsline {section}{\numberline {7.2}tangible product and pure service}{28}{section.7.2}%
+\contentsline {section}{\numberline {7.3}satisfaction and loyalty}{28}{section.7.3}%
+\contentsline {section}{\numberline {7.4}strategic marketing }{28}{section.7.4}%
+\contentsline {subsection}{\numberline {7.4.1}market and potencial market}{28}{subsection.7.4.1}%
+\contentsline {subsection}{\numberline {7.4.2}business portfolio}{28}{subsection.7.4.2}%
+\contentsline {subsubsection}{boston consulting group matrix}{29}{section*.9}%
 \contentsline {section}{\numberline {7.5}ansoff matrix}{29}{section.7.5}%
-\contentsline {subsubsection}{value proposition}{30}{section*.10}%
-\contentsline {subsection}{\numberline {7.5.1}mission}{30}{subsection.7.5.1}%
-\contentsline {chapter}{\numberline {8}marketing 05/10/2026}{32}{chapter.8}%
-\contentsline {section}{\numberline {8.1}market and customer value}{32}{section.8.1}%
-\contentsline {section}{\numberline {8.2}mission statement}{32}{section.8.2}%
-\contentsline {subsection}{\numberline {8.2.1}examples of mission}{32}{subsection.8.2.1}%
-\contentsline {section}{\numberline {8.3}corporate planning and bcg matrix limitations}{33}{section.8.3}%
-\contentsline {section}{\numberline {8.4}segmentation}{33}{section.8.4}%
-\contentsline {subsection}{\numberline {8.4.1}segmentation examples}{33}{subsection.8.4.1}%
-\contentsline {section}{\numberline {8.5}targeting}{33}{section.8.5}%
-\contentsline {section}{\numberline {8.6}positioning}{34}{section.8.6}%
-\contentsline {subsection}{\numberline {8.6.1}perceptual map example}{34}{subsection.8.6.1}%
-\contentsline {section}{\numberline {8.7}7/10/2026}{34}{section.8.7}%
-\contentsline {chapter}{\numberline {9}14/10/2026}{35}{chapter.9}%
-\contentsline {section}{\numberline {9.1}break-even point}{35}{section.9.1}%
-\contentsline {subsection}{\numberline {9.1.1}direct and indirect cost}{36}{subsection.9.1.1}%
-\contentsline {section}{\numberline {9.2}SWOT, PEST, PESTEL}{36}{section.9.2}%
-\contentsline {subsection}{\numberline {9.2.1}swot}{36}{subsection.9.2.1}%
-\contentsline {subsection}{\numberline {9.2.2}pest}{37}{subsection.9.2.2}%
-\contentsline {subsection}{\numberline {9.2.3}pestel}{37}{subsection.9.2.3}%
-\contentsline {section}{\numberline {9.3}CAME, Red Ocean and Blue Ocean, Porter's Five Forces}{37}{section.9.3}%
-\contentsline {chapter}{\numberline {10}competition Law}{39}{chapter.10}%
-\contentsline {section}{\numberline {10.1}how is the relevant market determined}{40}{section.10.1}%
-\contentsline {subsection}{\numberline {10.1.1}product dimension}{40}{subsection.10.1.1}%
-\contentsline {subsection}{\numberline {10.1.2}geographic dimension}{40}{subsection.10.1.2}%
-\contentsline {chapter}{\numberline {11}Acquisitions and Mergers}{42}{chapter.11}%
-\contentsline {section}{\numberline {11.1}The Due Diligence Process}{42}{section.11.1}%
-\contentsline {section}{\numberline {11.2}Corporate Synergies}{43}{section.11.2}%
-\contentsline {section}{\numberline {11.3}Post-Merger Integration and Cultural Clash}{43}{section.11.3}%
-\contentsline {section}{\numberline {11.4}Takeover Defense Tactics}{43}{section.11.4}%
-\contentsline {section}{\numberline {11.5}Horizontal Integration}{44}{section.11.5}%
-\contentsline {section}{\numberline {11.6}Vertical Integration}{45}{section.11.6}%
-\contentsline {section}{\numberline {11.7}Conglomerate Merger}{45}{section.11.7}%
-\contentsline {section}{\numberline {11.8}Outsourcing vs Offshoring}{46}{section.11.8}%
-\contentsline {subsection}{\numberline {11.8.1}Outsourcing}{46}{subsection.11.8.1}%
-\contentsline {subsection}{\numberline {11.8.2}Offshoring}{46}{subsection.11.8.2}%
-\contentsline {chapter}{\numberline {12}Law and Data Protection}{47}{chapter.12}%
-\contentsline {section}{\numberline {12.1}Law and the European Union}{47}{section.12.1}%
-\contentsline {subsection}{\numberline {12.1.1}What is law?}{47}{subsection.12.1.1}%
-\contentsline {subsection}{\numberline {12.1.2}EU law and national law}{47}{subsection.12.1.2}%
-\contentsline {subsection}{\numberline {12.1.3}Main types of EU legal acts}{47}{subsection.12.1.3}%
-\contentsline {subsection}{\numberline {12.1.4}Why EU law matters for business}{48}{subsection.12.1.4}%
-\contentsline {section}{\numberline {12.2}Data: Main Definitions}{48}{section.12.2}%
-\contentsline {subsection}{\numberline {12.2.1}Personal data and processing}{48}{subsection.12.2.1}%
-\contentsline {subsection}{\numberline {12.2.2}Special categories of personal data}{48}{subsection.12.2.2}%
-\contentsline {subsection}{\numberline {12.2.3}Non-personal, anonymous and pseudonymous data}{49}{subsection.12.2.3}%
-\contentsline {section}{\numberline {12.3}GDPR and Spanish Data Protection Law}{49}{section.12.3}%
-\contentsline {subsection}{\numberline {12.3.1}GDPR}{49}{subsection.12.3.1}%
-\contentsline {subsection}{\numberline {12.3.2}LOPDGDD}{49}{subsection.12.3.2}%
-\contentsline {section}{\numberline {12.4}GDPR Principles and Legal Bases}{49}{section.12.4}%
-\contentsline {subsection}{\numberline {12.4.1}Seven principles to remember}{49}{subsection.12.4.1}%
-\contentsline {subsection}{\numberline {12.4.2}Legal bases for processing}{50}{subsection.12.4.2}%
-\contentsline {subsection}{\numberline {12.4.3}Valid consent}{50}{subsection.12.4.3}%
-\contentsline {section}{\numberline {12.5}Rights of Individuals}{50}{section.12.5}%
-\contentsline {subsection}{\numberline {12.5.1}Three rights that are easy to confuse}{51}{subsection.12.5.1}%
-\contentsline {section}{\numberline {12.6}Company Responsibilities}{51}{section.12.6}%
-\contentsline {subsection}{\numberline {12.6.1}Controller and processor}{51}{subsection.12.6.1}%
-\contentsline {subsection}{\numberline {12.6.2}Main obligations}{52}{subsection.12.6.2}%
-\contentsline {subsection}{\numberline {12.6.3}Risk analysis and DPIA}{52}{subsection.12.6.3}%
-\contentsline {subsection}{\numberline {12.6.4}Data Protection Officer}{52}{subsection.12.6.4}%
-\contentsline {subsection}{\numberline {12.6.5}Personal data breaches}{53}{subsection.12.6.5}%
-\contentsline {subsection}{\numberline {12.6.6}Enforcement and penalties}{53}{subsection.12.6.6}%
-\contentsline {section}{\numberline {12.7}Business Cases}{53}{section.12.7}%
-\contentsline {subsection}{\numberline {12.7.1}Holaluz: Supplier Access and Security}{53}{subsection.12.7.1}%
-\contentsline {subsection}{\numberline {12.7.2}LaLiga: Biometric Access and the DPIA}{54}{subsection.12.7.2}%
-\contentsline {chapter}{\numberline {13} Intellectual Property and Cybersecurity}{55}{chapter.13}%
-\contentsline {section}{\numberline {13.1}Protecting Business Assets}{55}{section.13.1}%
-\contentsline {section}{\numberline {13.2}Intellectual Property and Protection Methods}{55}{section.13.2}%
-\contentsline {subsection}{\numberline {13.2.1}Definition and business purpose}{55}{subsection.13.2.1}%
-\contentsline {subsection}{\numberline {13.2.2}Registration, automatic protection and contracts}{55}{subsection.13.2.2}%
-\contentsline {subsection}{\numberline {13.2.3}Trade secrets}{56}{subsection.13.2.3}%
-\contentsline {section}{\numberline {13.3}Main Intellectual Property Rights}{56}{section.13.3}%
-\contentsline {subsection}{\numberline {13.3.1}Patents}{56}{subsection.13.3.1}%
-\contentsline {subsection}{\numberline {13.3.2}Patent exclusions and limits}{57}{subsection.13.3.2}%
-\contentsline {subsection}{\numberline {13.3.3}Patent licences}{57}{subsection.13.3.3}%
-\contentsline {subsection}{\numberline {13.3.4}Utility models}{57}{subsection.13.3.4}%
-\contentsline {subsection}{\numberline {13.3.5}Industrial designs}{57}{subsection.13.3.5}%
-\contentsline {subsection}{\numberline {13.3.6}Trademarks, brands and domain names}{58}{subsection.13.3.6}%
-\contentsline {subsection}{\numberline {13.3.7}Copyright: Economic and Moral Rights}{58}{subsection.13.3.7}%
-\contentsline {section}{\numberline {13.4}Open Source, Copyleft and Public Domain}{58}{section.13.4}%
-\contentsline {section}{\numberline {13.5}Integrated Example: A Running Shoe Company}{59}{section.13.5}%
-\contentsline {section}{\numberline {13.6}Cybersecurity and Its Link to Data Protection}{59}{section.13.6}%
-\contentsline {chapter}{\numberline {14}human resources}{61}{chapter.14}%
-\contentsline {section}{\numberline {14.1}internal environment}{61}{section.14.1}%
-\contentsline {section}{\numberline {14.2}external elements}{62}{section.14.2}%
-\contentsline {section}{\numberline {14.3}engage people}{64}{section.14.3}%
-\contentsline {chapter}{\numberline {15}board of directors and Managers}{65}{chapter.15}%
-\contentsline {subsection}{\numberline {15.0.1}Executive vs. Non-Executive Directors}{65}{subsection.15.0.1}%
-\contentsline {subsection}{\numberline {15.0.2} C-level Executives}{66}{subsection.15.0.2}%
-\contentsline {chapter}{\numberline {16}digital trasformation}{67}{chapter.16}%
-\contentsline {section}{\numberline {16.1}digitization, digitalization, digital transformation}{68}{section.16.1}%
-\contentsline {subsection}{\numberline {16.1.1}advantagies of digital transformation}{68}{subsection.16.1.1}%
-\contentsline {subsection}{\numberline {16.1.2}challengers of digital trasformation}{68}{subsection.16.1.2}%
-\contentsline {subsection}{\numberline {16.1.3}long tail}{68}{subsection.16.1.3}%
+\contentsline {subsection}{\numberline {7.5.1}value proposition}{30}{subsection.7.5.1}%
+\contentsline {subsection}{\numberline {7.5.2}strategic planning}{31}{subsection.7.5.2}%
+\contentsline {subsubsection}{customer value}{31}{section*.10}%
+\contentsline {subsection}{\numberline {7.5.3}mission statement}{31}{subsection.7.5.3}%
+\contentsline {subsubsection}{examples of mission}{31}{section*.11}%
+\contentsline {section}{\numberline {7.6}corporate planning and bcg matrix limitations}{31}{section.7.6}%
+\contentsline {section}{\numberline {7.7}segmentation}{32}{section.7.7}%
+\contentsline {subsection}{\numberline {7.7.1}segmentation examples}{32}{subsection.7.7.1}%
+\contentsline {section}{\numberline {7.8}targeting}{32}{section.7.8}%
+\contentsline {section}{\numberline {7.9}positioning}{32}{section.7.9}%
+\contentsline {subsection}{\numberline {7.9.1}perceptual map example}{33}{subsection.7.9.1}%
+\contentsline {section}{\numberline {7.10}7/10/2026}{33}{section.7.10}%
+\contentsline {chapter}{\numberline {8}14/10/2026}{34}{chapter.8}%
+\contentsline {section}{\numberline {8.1}break-even point}{34}{section.8.1}%
+\contentsline {subsection}{\numberline {8.1.1}direct and indirect cost}{35}{subsection.8.1.1}%
+\contentsline {section}{\numberline {8.2}SWOT, PEST, PESTEL}{35}{section.8.2}%
+\contentsline {subsection}{\numberline {8.2.1}swot}{35}{subsection.8.2.1}%
+\contentsline {subsection}{\numberline {8.2.2}pest}{36}{subsection.8.2.2}%
+\contentsline {subsection}{\numberline {8.2.3}pestel}{36}{subsection.8.2.3}%
+\contentsline {section}{\numberline {8.3}CAME, Red Ocean and Blue Ocean, Porter's Five Forces}{36}{section.8.3}%
+\contentsline {chapter}{\numberline {9}competition Law}{38}{chapter.9}%
+\contentsline {section}{\numberline {9.1}how is the relevant market determined}{39}{section.9.1}%
+\contentsline {subsection}{\numberline {9.1.1}product dimension}{39}{subsection.9.1.1}%
+\contentsline {subsection}{\numberline {9.1.2}geographic dimension}{39}{subsection.9.1.2}%
+\contentsline {chapter}{\numberline {10}Acquisitions and Mergers}{41}{chapter.10}%
+\contentsline {section}{\numberline {10.1}The Due Diligence Process}{41}{section.10.1}%
+\contentsline {section}{\numberline {10.2}Corporate Synergies}{42}{section.10.2}%
+\contentsline {section}{\numberline {10.3}Post-Merger Integration and Cultural Clash}{42}{section.10.3}%
+\contentsline {section}{\numberline {10.4}Takeover Defense Tactics}{42}{section.10.4}%
+\contentsline {section}{\numberline {10.5}Horizontal Integration}{43}{section.10.5}%
+\contentsline {section}{\numberline {10.6}Vertical Integration}{44}{section.10.6}%
+\contentsline {section}{\numberline {10.7}Conglomerate Merger}{44}{section.10.7}%
+\contentsline {section}{\numberline {10.8}Outsourcing vs Offshoring}{45}{section.10.8}%
+\contentsline {subsection}{\numberline {10.8.1}Outsourcing}{45}{subsection.10.8.1}%
+\contentsline {subsection}{\numberline {10.8.2}Offshoring}{45}{subsection.10.8.2}%
+\contentsline {chapter}{\numberline {11}Law and Data Protection}{46}{chapter.11}%
+\contentsline {section}{\numberline {11.1}Law and the European Union}{46}{section.11.1}%
+\contentsline {subsection}{\numberline {11.1.1}What is law?}{46}{subsection.11.1.1}%
+\contentsline {subsection}{\numberline {11.1.2}EU law and national law}{46}{subsection.11.1.2}%
+\contentsline {subsection}{\numberline {11.1.3}Main types of EU legal acts}{46}{subsection.11.1.3}%
+\contentsline {subsection}{\numberline {11.1.4}Why EU law matters for business}{47}{subsection.11.1.4}%
+\contentsline {section}{\numberline {11.2}Data: Main Definitions}{47}{section.11.2}%
+\contentsline {subsection}{\numberline {11.2.1}Personal data and processing}{47}{subsection.11.2.1}%
+\contentsline {subsection}{\numberline {11.2.2}Special categories of personal data}{47}{subsection.11.2.2}%
+\contentsline {subsection}{\numberline {11.2.3}Non-personal, anonymous and pseudonymous data}{48}{subsection.11.2.3}%
+\contentsline {section}{\numberline {11.3}GDPR and Spanish Data Protection Law}{48}{section.11.3}%
+\contentsline {subsection}{\numberline {11.3.1}GDPR}{48}{subsection.11.3.1}%
+\contentsline {subsection}{\numberline {11.3.2}LOPDGDD}{48}{subsection.11.3.2}%
+\contentsline {section}{\numberline {11.4}GDPR Principles and Legal Bases}{48}{section.11.4}%
+\contentsline {subsection}{\numberline {11.4.1}Seven principles to remember}{48}{subsection.11.4.1}%
+\contentsline {subsection}{\numberline {11.4.2}Legal bases for processing}{49}{subsection.11.4.2}%
+\contentsline {subsection}{\numberline {11.4.3}Valid consent}{49}{subsection.11.4.3}%
+\contentsline {section}{\numberline {11.5}Rights of Individuals}{49}{section.11.5}%
+\contentsline {subsection}{\numberline {11.5.1}Three rights that are easy to confuse}{50}{subsection.11.5.1}%
+\contentsline {section}{\numberline {11.6}Company Responsibilities}{50}{section.11.6}%
+\contentsline {subsection}{\numberline {11.6.1}Controller and processor}{50}{subsection.11.6.1}%
+\contentsline {subsection}{\numberline {11.6.2}Main obligations}{51}{subsection.11.6.2}%
+\contentsline {subsection}{\numberline {11.6.3}Risk analysis and DPIA}{51}{subsection.11.6.3}%
+\contentsline {subsection}{\numberline {11.6.4}Data Protection Officer}{51}{subsection.11.6.4}%
+\contentsline {subsection}{\numberline {11.6.5}Personal data breaches}{52}{subsection.11.6.5}%
+\contentsline {subsection}{\numberline {11.6.6}Enforcement and penalties}{52}{subsection.11.6.6}%
+\contentsline {section}{\numberline {11.7}Business Cases}{52}{section.11.7}%
+\contentsline {subsection}{\numberline {11.7.1}Holaluz: Supplier Access and Security}{52}{subsection.11.7.1}%
+\contentsline {subsection}{\numberline {11.7.2}LaLiga: Biometric Access and the DPIA}{53}{subsection.11.7.2}%
+\contentsline {chapter}{\numberline {12} Intellectual Property and Cybersecurity}{54}{chapter.12}%
+\contentsline {section}{\numberline {12.1}Protecting Business Assets}{54}{section.12.1}%
+\contentsline {section}{\numberline {12.2}Intellectual Property and Protection Methods}{54}{section.12.2}%
+\contentsline {subsection}{\numberline {12.2.1}Definition and business purpose}{54}{subsection.12.2.1}%
+\contentsline {subsection}{\numberline {12.2.2}Registration, automatic protection and contracts}{54}{subsection.12.2.2}%
+\contentsline {subsection}{\numberline {12.2.3}Trade secrets}{55}{subsection.12.2.3}%
+\contentsline {section}{\numberline {12.3}Main Intellectual Property Rights}{55}{section.12.3}%
+\contentsline {subsection}{\numberline {12.3.1}Patents}{55}{subsection.12.3.1}%
+\contentsline {subsection}{\numberline {12.3.2}Patent exclusions and limits}{56}{subsection.12.3.2}%
+\contentsline {subsection}{\numberline {12.3.3}Patent licences}{56}{subsection.12.3.3}%
+\contentsline {subsection}{\numberline {12.3.4}Utility models}{56}{subsection.12.3.4}%
+\contentsline {subsection}{\numberline {12.3.5}Industrial designs}{56}{subsection.12.3.5}%
+\contentsline {subsection}{\numberline {12.3.6}Trademarks, brands and domain names}{57}{subsection.12.3.6}%
+\contentsline {subsection}{\numberline {12.3.7}Copyright: Economic and Moral Rights}{57}{subsection.12.3.7}%
+\contentsline {section}{\numberline {12.4}Open Source, Copyleft and Public Domain}{57}{section.12.4}%
+\contentsline {section}{\numberline {12.5}Integrated Example: A Running Shoe Company}{58}{section.12.5}%
+\contentsline {section}{\numberline {12.6}Cybersecurity and Its Link to Data Protection}{58}{section.12.6}%
+\contentsline {chapter}{\numberline {13}human resources}{60}{chapter.13}%
+\contentsline {section}{\numberline {13.1}internal environment}{60}{section.13.1}%
+\contentsline {section}{\numberline {13.2}external elements}{61}{section.13.2}%
+\contentsline {section}{\numberline {13.3}engage people}{63}{section.13.3}%
+\contentsline {chapter}{\numberline {14}board of directors and Managers}{64}{chapter.14}%
+\contentsline {subsection}{\numberline {14.0.1}Executive vs. Non-Executive Directors}{64}{subsection.14.0.1}%
+\contentsline {subsection}{\numberline {14.0.2} C-level Executives}{65}{subsection.14.0.2}%
+\contentsline {chapter}{\numberline {15}digital trasformation}{66}{chapter.15}%
+\contentsline {section}{\numberline {15.1}digitization, digitalization, digital transformation}{67}{section.15.1}%
+\contentsline {subsection}{\numberline {15.1.1}advantagies of digital transformation}{67}{subsection.15.1.1}%
+\contentsline {subsection}{\numberline {15.1.2}challengers of digital trasformation}{67}{subsection.15.1.2}%
+\contentsline {subsection}{\numberline {15.1.3}long tail}{67}{subsection.15.1.3}%
